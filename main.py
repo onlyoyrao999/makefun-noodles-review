@@ -1,6 +1,6 @@
 import os
 
-LINE = "★☆☆☆☆ 2:07am, third packet this week, boiled in the unwashed mug over a 9am deadline. I came with instructions and a best-before date — somehow I'm still the most organized thing in his life."
+LINE = "★☆☆☆☆ 2:07am, third packet this week, boiled in the unwashed mug before a 9am deadline. I came with instructions and an expiry date — and I'm still the most organized thing in his life."
 
 
 def main():
